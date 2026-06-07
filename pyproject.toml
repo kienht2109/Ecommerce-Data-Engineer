@@ -1,0 +1,24 @@
+[project]
+name = "ecommerce-data"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "apache-flink-libraries>=2.2.1",
+    "avro>=1.12.1",
+    "acryl-datahub[datahub-rest]>=0.15.0",
+    "cloudpickle>=3.1.2",
+    "confluent-kafka[avro]>=2.14.2",
+    "kafka-python>=2.3.2",
+    "pandas>=3.0.3",
+    "psycopg2-binary>=2.9.12",
+    "py4j>=0.10.9.9",
+    "pyarrow==22.0.0",
+    "pyiceberg[pyarrow,sql-sqlite]>=0.10.0",
+    "pyyaml>=6.0.2",
+    "ruamel-yaml",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
